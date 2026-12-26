@@ -1,0 +1,16 @@
+build/
+*.log
+*.o
+*.dll
+*.exe
+*.bundle
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+
+HANDOFF.md
+.env
+.env.*
+!.env.example
